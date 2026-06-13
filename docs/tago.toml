@@ -1,0 +1,10 @@
+title       = "joel"
+baseURL     = "https://joelonsoftware-cli.tamnd.com/"
+description = "Browse Joel on Software blog"
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/joelonsoftware-cli"
